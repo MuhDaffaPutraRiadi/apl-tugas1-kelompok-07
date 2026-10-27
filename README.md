@@ -47,7 +47,6 @@ Layanan beasiswa: pendaftaran, unggah berkas, seleksi dan penilaian berkas, dan 
 Layanan magang dan studi independen (MSIB): pendaftaran, penempatan mitra, logbook, bimbingan, dan penilaian
 Layanan peminjaman fasilitas dan ruang kampus: pengajuan, persetujuan, jadwal pemakaian, dan serah terima
 Layanan rusunawa: pendaftaran, seleksi, penempatan kamar, dan pengaduan penghuni
-|
 | Perwakilan kelompok | [Muh Daffa Putra Riadi, 13020240186] |
 
 ## Anggota
