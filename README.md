@@ -5,7 +5,7 @@ Konteks & Keputusan Arsitektur (Pertemuan 5) serta Karakteristik Arsitektur & At
 | Keterangan | Isi |
 |---|---|
 | Kelompok | Bagian [VII] – Kelompok [07] |
-| Subsistem | [Academic Management
+| Subsistem | Academic Management
 Student Learning Platform
 Assignment & Assessment
 Assignment & Assessment
@@ -25,8 +25,7 @@ Layanan Pendukung Kampus
 Assignment & Assessment
 Academic Management
 Layanan Pendukung Kampus
-Academic Management
-] |
+Academic Management |
 | Layanan inti | [Layanan KRS di SIAKAD: pengisian, persetujuan dosen wali, perubahan, dan cetak KRS
 Layanan kelas di SPADA UMI-Kalam: pendaftaran kelas, unggah materi, akses materi, dan pengumuman
 Layanan tugas di SPADA UMI-Kalam: pemberian tugas, pengumpulan, tenggat, dan pemeriksaan kemiripan
