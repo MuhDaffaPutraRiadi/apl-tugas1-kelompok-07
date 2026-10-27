@@ -26,7 +26,7 @@ Assignment & Assessment
 Academic Management
 Layanan Pendukung Kampus
 Academic Management |
-| Layanan inti | [Layanan KRS di SIAKAD: pengisian, persetujuan dosen wali, perubahan, dan cetak KRS
+| Layanan inti | Layanan KRS di SIAKAD: pengisian, persetujuan dosen wali, perubahan, dan cetak KRS
 Layanan kelas di SPADA UMI-Kalam: pendaftaran kelas, unggah materi, akses materi, dan pengumuman
 Layanan tugas di SPADA UMI-Kalam: pemberian tugas, pengumpulan, tenggat, dan pemeriksaan kemiripan
 Layanan tugas akhir: pengajuan judul, penetapan pembimbing, bimbingan, seminar atau sidang, dan penilaian
@@ -47,7 +47,7 @@ Layanan beasiswa: pendaftaran, unggah berkas, seleksi dan penilaian berkas, dan 
 Layanan magang dan studi independen (MSIB): pendaftaran, penempatan mitra, logbook, bimbingan, dan penilaian
 Layanan peminjaman fasilitas dan ruang kampus: pengajuan, persetujuan, jadwal pemakaian, dan serah terima
 Layanan rusunawa: pendaftaran, seleksi, penempatan kamar, dan pengaduan penghuni
-] |
+|
 | Perwakilan kelompok | [Muh Daffa Putra Riadi, 13020240186] |
 
 ## Anggota
