@@ -5,8 +5,50 @@ Konteks & Keputusan Arsitektur (Pertemuan 5) serta Karakteristik Arsitektur & At
 | Keterangan | Isi |
 |---|---|
 | Kelompok | Bagian [VII] – Kelompok [07] |
-| Subsistem | [salin dari tabel 2.2 pada dokumen tugas] |
-| Layanan inti | [salin dari tabel 2.2 pada dokumen tugas] |
+| Subsistem | [Academic Management
+Student Learning Platform
+Assignment & Assessment
+Assignment & Assessment
+Attendance Management
+Academic Management
+Student Learning Platform
+Assignment & Assessment
+Academic Management
+Attendance Management
+Academic Management
+Student Learning Platform
+Assignment & Assessment
+Layanan Pendukung Kampus
+Attendance Management
+Academic Management
+Layanan Pendukung Kampus
+Assignment & Assessment
+Academic Management
+Layanan Pendukung Kampus
+Academic Management
+] |
+| Layanan inti | [Layanan KRS di SIAKAD: pengisian, persetujuan dosen wali, perubahan, dan cetak KRS
+Layanan kelas di SPADA UMI-Kalam: pendaftaran kelas, unggah materi, akses materi, dan pengumuman
+Layanan tugas di SPADA UMI-Kalam: pemberian tugas, pengumpulan, tenggat, dan pemeriksaan kemiripan
+Layanan tugas akhir: pengajuan judul, penetapan pembimbing, bimbingan, seminar atau sidang, dan penilaian
+Layanan presensi kuliah: absen mahasiswa, pembukaan sesi oleh dosen, koreksi presensi, dan laporan
+Layanan jadwal kuliah dan ruang: jadwal pribadi, perubahan jadwal, informasi ruang, dan bentrok jadwal
+Layanan repository institusi dan jurnal ilmiah UMI: unggah karya, verifikasi, publikasi, dan pencarian
+Layanan penilaian tugas: rubrik, penilaian dosen, umpan balik, dan rekap nilai tugas
+Layanan pembayaran biaya pendidikan: informasi tagihan, pembayaran, konfirmasi, dan riwayat pembayaran
+Layanan rekap kehadiran: rekap per mahasiswa, persentase, peringatan, dan syarat mengikuti ujian
+Layanan nilai di SIAKAD: input nilai oleh dosen, pengesahan, KHS, transkrip, dan sanggahan nilai
+Layanan perpustakaan: pencarian katalog, peminjaman, perpanjangan, dan akses koleksi digital
+Layanan KKN Tematik (Membangun Desa): pendaftaran, penempatan desa, bimbingan dosen, laporan kegiatan, dan penilaian
+Layanan pengaduan dan pelaporan AMANAH: pengiriman laporan, penugasan ke unit, tindak lanjut, dan umpan balik
+Layanan izin dan sakit: pengajuan, bukti, persetujuan, dan pencatatan ke presensi
+Layanan wisuda dan ijazah: pendaftaran, verifikasi berkas, jadwal, dan pengambilan ijazah
+Layanan akun dan jaringan kampus (PDTI): permintaan akun, pengaduan jaringan, dan pemantauan layanan
+Layanan beasiswa: pendaftaran, unggah berkas, seleksi dan penilaian berkas, dan pengumuman
+Layanan magang dan studi independen (MSIB): pendaftaran, penempatan mitra, logbook, bimbingan, dan penilaian
+Layanan peminjaman fasilitas dan ruang kampus: pengajuan, persetujuan, jadwal pemakaian, dan serah terima
+Layanan rusunawa: pendaftaran, seleksi, penempatan kamar, dan pengaduan penghuni
+] |
 | Perwakilan kelompok | [Muh Daffa Putra Riadi, 13020240186] |
 
 ## Anggota
