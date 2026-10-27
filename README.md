@@ -4,10 +4,10 @@ Konteks & Keputusan Arsitektur (Pertemuan 5) serta Karakteristik Arsitektur & At
 
 | Keterangan | Isi |
 |---|---|
-| Kelompok | Bagian [I / II / III] – Kelompok [XX] |
+| Kelompok | Bagian [VII] – Kelompok [07] |
 | Subsistem | [salin dari tabel 2.2 pada dokumen tugas] |
 | Layanan inti | [salin dari tabel 2.2 pada dokumen tugas] |
-| Perwakilan kelompok | [nama, stambuk] |
+| Perwakilan kelompok | [Muh Daffa Putra Riadi, 13020240186] |
 
 ## Anggota
 
