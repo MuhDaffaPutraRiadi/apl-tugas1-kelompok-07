@@ -16,7 +16,9 @@ Berikut adalah 8 kandidat karakteristik arsitektur beserta alasannya:
 **3 Karakteristik Pendorong (Driving Characteristics) yang Dipilih:**
 1. **Kinerja**: Karena ini adalah repository ilmiah, pencarian dokumen (search engine) adalah fungsi yang paling masif dan sering dipakai; kecepatan sangat diutamakan.
 2. **Keamanan**: Repository institusi memuat aset hak cipta intelektual. Hal ini butuh perlindungan dari modifikasi yang tidak sah dan mewajibkan otentikasi ketat bagi pengulas.
-3. **Skalabilitas**: Mengelola unggahan PDF membutuhkan penyimpanan yang sangat besar. Arsitektur harus bisa menampung beban penambahan file baru tanpa melumpuhkan infrastruktur yang sudah ada. 
+3. **Skalabilitas**: Mengelola unggahan PDF membutuhkan penyimpanan yang sangat besar. Arsitektur harus bisa menampung beban penambahan file baru tanpa melumpuhkan infrastruktur yang sudah ada.
+
+<!-- Penanggung jawab: [Muhammad Ishak_13020240180] -->
 <!-- Yang diminta: Daftar 8-10 kandidat karakteristik, dengan kategori (operasional, struktural, lintas sektor) dan alasan. -->
 <!-- Hapus komentar ini setelah bagian selesai. -->
 
