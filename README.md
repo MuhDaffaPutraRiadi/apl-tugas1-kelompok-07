@@ -54,7 +54,7 @@ Layanan rusunawa: pendaftaran, seleksi, penempatan kamar, dan pengaduan penghuni
 | No | Stambuk | Nama | Akun GitHub | Kode yang dikerjakan |
 |---|---|---|---|---|
 | 1 | 13020240186 | Muh Daffa Putra Riadi | airithowatanabe@gmail.com | A |
-| 2 | | | @ | |
+| 2 | 13020240180 | Muhammad Ishak| @muhishak4506@gmail.com | B |
 | 3 | | | @ | |
 | 4 | | | @ | |
 
