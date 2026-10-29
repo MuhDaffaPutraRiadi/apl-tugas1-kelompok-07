@@ -13,3 +13,6 @@
 2. **Kinerja vs Skalabilitas (Kapasitas Penyimpanan)**
    * **Dampak:** Menyimpan seluruh indeks pencarian metadata di dalam memori/RAM (*cache*) akan mendongkrak pencarian menjadi sangat cepat (kinerja maksimal). Namun, jika volume jurnal terus bertambah (skalabilitas), RAM akan segera penuh dan biaya server menjadi mahal.
    * **Keputusan:** Kinerja didahulukan khusus untuk *metadata* (teks dan abstrak) agar cepat dicari melalui *cache*. Sedangkan *file aktual* (PDF) diposisikan ke penyimpanan objek (*Object Storage*) yang lebih terukur dan berskala raksasa, meskipun kecepatan bacanya lebih standar.
+3. **Konsistensi Data vs Ketersediaan Sistem (Availability)**
+   * **Dampak:** Menjamin konsistensi data secara instan (strong consistency) di seluruh server saat ada transaksi unggah jurnal baru akan memperlambat waktu respons dan berisiko membuat sistem tidak dapat diakses (downtime) jika salah satu node server bermasalah.
+   *  **Keputusan:**Menerapkan konsep eventual consistency, di mana data jurnal yang baru diunggah langsung tersedia untuk pengunggah, sementara pembaruan indeks pencarian global disinkronkan secara berkala dalam hitungan detik.
