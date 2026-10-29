@@ -55,7 +55,7 @@ Layanan rusunawa: pendaftaran, seleksi, penempatan kamar, dan pengaduan penghuni
 |---|---|---|---|---|
 | 1 | 13020240186 | Muh Daffa Putra Riadi | airithowatanabe@gmail.com | A |
 | 2 | 13020240180 | Muhammad Ishak| muhishak4506@gmail.com | B |
-| 3 | | | @ | |
+| 3 | 13020240188 | Muh Fathul Mubarak |mubarakfathul79@gmail.com | B |
 | 4 | | | @ | |
 
 ## Peta berkas dan penanggung jawab
