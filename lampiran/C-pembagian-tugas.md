@@ -8,7 +8,7 @@ Cara mengambil tautan: buka tab **Commits**, klik commit yang dimaksud, salin al
 |---|---|---|---|---|---|---|
 | 1 | 13020240186 | Muh. Daffa Putra Riadi | A1 | Menganalisis empat konteks arsitektur (teknis, siklus hidup proyek, bisnis, profesional) pada layanan repository institusi dan jurnal ilmiah UMI; menyusun tabel kondisi layanan beserta pengaruhnya pada arsitektur | Riwayat berkas laporan/A1-konteks-arsitektur.md ([tempel tautan History]); commit "[A1] tulis analisis empat konteks arsitektur" ([https://github.com/MuhDaffaPutraRiadi/apl-tugas1-kelompok-07/commit/9487b18af2fdd58d91a43ce57b237cd68bd6e3ae]) | Tunda |
 | 2 | 13020240180 | Muhammad Ishak | B1 | | [3ae9861977427fc11c9d3a6dadc62ea822025629](https://github.com/MuhDaffaPutraRiadi/apl-tugas1-kelompok-07/commit/3ae9861977427fc11c9d3a6dadc62ea822025629) | selesai |
-| 3 | 13020240180 | Muhammad Ishak | B2 |https://github.com/MuhDaffaPutraRiadi/apl-tugas1-kelompok-07/commit/0eca4fe98369245a3aaa5801abee406abbf2c119 | Selesai | |
-| 4 | 13020240180 | Muhammad Ishak | B3 | | Selesai | |
+| 3 | 13020240180 | Muhammad Ishak | B2 || [Selesai](https://github.com/MuhDaffaPutraRiadi/apl-tugas1-kelompok-07/commit/0eca4fe98369245a3aaa5801abee406abbf2c119 ) | Selesai |
+| 4 | 13020240180 | Muhammad Ishak | B3 | |  | Selesai |
 | 5 | | | | | | |
 | 6 | | | | | | |
