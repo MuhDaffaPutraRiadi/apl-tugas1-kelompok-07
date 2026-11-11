@@ -21,3 +21,25 @@ Tabel berikut mendaftarkan 6 stakeholder dari lima kelompok stakeholder utama un
 ## 2. Peta Power/Interest (Mendelow Framework)
 
  visualisasi peta Power/Interest untuk stakeholder Repository UMI:
+
+ PENGARUH (POWER) →
+      Tinggi                       Rendah
+ +--------------------------------+--------------------------------+
+ | **Keep Satisfied (Puaskan)**   | **Manage Closely (Kelola)**    |
+T | - Pihak Eksternal              | - Pengelola Repository/LPPM    |
+I |   (Google Scholar/SINTA)       | - Tim IT PDTI UMI             |
+N |                                |                                |
+G |                                |                                |
+G |--------------------------------+--------------------------------|
+I | Monitor (Pantau)           | Keep Informed (Beri Info)  |
+| - Tim Pengembang (Dev)         | - Mahasiswa / Dosen Penulis    |
+i |                                |                                |
+n |                                |                                |
+t |                                |                                |
++--------------------------------+--------------------------------+
+
+### Strategi Pengelolaan Kuadran:
+1. **Manage Closely (Power Tinggi / Interest Tinggi):** *Pengelola Repository/LPPM* dan *Tim IT PDTI UMI*. Dilibatkan langsung dalam pengambilan keputusan arsitektur, penetapan standar metadata, dan alokasi kapasitas server.
+2. **Keep Satisfied (Power Tinggi / Interest Rendah):** *Pihak Eksternal (Pengindeks SINTA/Google Scholar)*. Memastikan standar interoperabilitas (OAI-PMH) terpenuhi agar tidak ada pembatasan/pemblokiran pengindeksan institusi.
+3. **Keep Informed (Power Rendah / Interest Tinggi):** *Mahasiswa & Dosen Penulis*. Memberikan panduan penggunaan yang jelas, status alur verifikasi karya ilmiah secara transparan, dan pengumuman jika terjadi pemeliharaan sistem.
+4. **Monitor (Power Rendah / Interest Rendah):** *Tim Pengembang (Dev)*. Dipantau kinerjanya melalui *code review* dan pelaporan tugas secara berkala tanpa perlu pelibatan rapat manajemen berlebihan.
