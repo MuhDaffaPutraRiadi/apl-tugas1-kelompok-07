@@ -5,7 +5,7 @@
 <!-- Hapus komentar ini setelah bagian selesai. -->
 
 
-# A2. Stakeholder dan Peta Power/Interest
+
 
 ## 1. Stakeholder Register
 Tabel berikut mendaftarkan 6 stakeholder dari lima kelompok stakeholder utama untuk Layanan Repository Institusi dan Jurnal Ilmiah UMI:
