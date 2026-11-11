@@ -15,5 +15,5 @@ https://github.com/MuhDaffaPutraRiadi/apl-tugas1-kelompok-07/commit/43670af8aaec
 https://github.com/MuhDaffaPutraRiadi/apl-tugas1-kelompok-07/commit/de7ac514d7a7e32a4b46c022c8e4e8e9b7b9b806
 https://github.com/MuhDaffaPutraRiadi/apl-tugas1-kelompok-07/commit/224329c06a12beb965c17a76c2fe4d9eb5d02ad9
 https://github.com/MuhDaffaPutraRiadi/apl-tugas1-kelompok-07/commit/96cfbf89450a73af5efaf26e3a29866c96536d79
-https://github.com/MuhDaffaPutraRiadi/apl-tugas1-kelompok-07/commit/cad59ba3f5066d1cc32ea93bd163a36f6afeab72 | Selesai |
+https://github.com/MuhDaffaPutraRiadi/apl-tugas1-kelompok-07/commit/cad59ba3f5066d1cc32ea93bd163a36f6afeab72| Selesai |
 
