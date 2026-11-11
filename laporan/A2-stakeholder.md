@@ -25,7 +25,7 @@ Tabel berikut mendaftarkan 6 stakeholder dari lima kelompok stakeholder utama un
 
 Posisi tiap stakeholder pada Peta *Power/Interest* digambarkan pada diagram `diagram/A2-peta-power-interest.png`. Berikut adalah pembagian kuadran dan strategi pengelolaannya:
 
-![Peta Power Interest Stakeholder](diagram/A2-peta-power-interest.png)
+(diagram/A2-peta-power-interest.png)
 
 ---
 
