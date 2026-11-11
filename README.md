@@ -53,8 +53,8 @@ Layanan rusunawa: pendaftaran, seleksi, penempatan kamar, dan pengaduan penghuni
 
 | No | Stambuk | Nama | Akun GitHub | Kode yang dikerjakan |
 |---|---|---|---|---|
-| 1 | 13020240186 | Muh Daffa Putra Riadi | airithowatanabe@gmail.com | A |
-| 2 | 13020240180 | Muhammad Ishak| muhishak4506@gmail.com | B |
+| 1 | 13020240186 | Muh Daffa Putra Riadi | airithowatanabe@gmail.com | A1 |
+| 2 | 13020240180 | Muhammad Ishak| muhishak4506@gmail.com | A2-A5, B1-B3 |
 | 3 | 13020240188 | Muh Fathul Mubarak |mubarakfathul79@gmail.com | B |
 | 4 | | | @ | |
 
@@ -64,19 +64,19 @@ Status: Belum / Draf / Selesai. Perbarui tabel ini setiap ada perubahan.
 
 | Kode | Berkas | Penanggung jawab | Status |
 |---|---|---|---|
-| BAB I | laporan/BAB1-pendahuluan.md | | Belum |
+| BAB I | laporan/BAB1-pendahuluan.md | | Selesai |
 | A1 | laporan/A1-konteks-arsitektur.md | | Selesai |
-| A2 | laporan/A2-stakeholder.md | | Belum |
-| A3 | laporan/A3-batasan.md | | Belum |
-| A4 | laporan/A4-asr.md | | Belum |
-| A5 | laporan/A5-keputusan-arsitektur.md dan adr/ | | Belum |
+| A2 | laporan/A2-stakeholder.md | | Selesai |
+| A3 | laporan/A3-batasan.md | | Selesai |
+| A4 | laporan/A4-asr.md | | Selesai |
+| A5 | laporan/A5-keputusan-arsitektur.md dan adr/ | | Selesai |
 | B1 | laporan/B1-karakteristik.md | | Selesai |
 | B2 | laporan/B2-atribut-terukur.md | | Selesai |
 | B3 | laporan/B3-tiga-struktur.md dan diagram/ | | Selesai |
 | B4 | laporan/B4-iso-25010.md | | Selesai |
 | B5 | laporan/B5-trade-off.md | | Selesai |
-| BAB IV | laporan/BAB4-penutup.md | | Belum |
-| Pustaka | laporan/daftar-pustaka.md | | Belum |
+| BAB IV | laporan/BAB4-penutup.md | | Selesai |
+| Pustaka | laporan/daftar-pustaka.md | | Selesai |
 
 ## Laporan PDF terakhir
 
