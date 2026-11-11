@@ -11,3 +11,8 @@
 |---|---|
 | Data apa yang paling sering Anda butuhkan dari sistem repository untuk keperluan akreditasi? | Rekapitulasi jumlah publikasi dosen dan mahasiswa per program studi, serta bukti persetujuan (riwayat *review*) dokumen secara transparan. |
 | Bagaimana dampak pengambilan data laporan yang besar tersebut terhadap sistem saat ini? | Penarikan data agregasi dalam jumlah besar sering membuat *database* lambat atau nge-*hang*, sehingga kami terpaksa meminta data secara manual ke bagian IT. |
+
+### Temuan yang dipakai pada laporan
+
+- A2: Auditor Mutu Internal ditempatkan pada kuadran *Keep Satisfied* dengan strategi penyediaan *log* yang transparan dan aman.
+- A5: Mendorong arsitektur yang menggunakan replikasi database (CQRS/Database terpisah untuk *read* dan *write*) agar kueri pelaporan auditor tidak mengganggu performa transaksi utama.
