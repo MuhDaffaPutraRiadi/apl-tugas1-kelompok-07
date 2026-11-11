@@ -2,7 +2,7 @@
 
 - **Tanggal:** 26-10-2026
 - **Responden (peran saja):** Tim Operasional Server / IT PDTI UMI (R3)
-- **Pewawancara:** [Nama Anggota 3]
+- **Pewawancara:** [Muh Daffa Putra Riadi]
 - **Layanan yang dibahas:** Infrastruktur dan Penyimpanan Jurnal Ilmiah
 
 ### Pertanyaan dan ringkasan jawaban
