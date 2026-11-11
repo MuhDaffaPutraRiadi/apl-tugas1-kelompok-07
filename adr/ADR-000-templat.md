@@ -28,7 +28,7 @@ Compliance
 Memastikan keputusan dipatuhi melalui pengujian beban (load testing) pencarian otomatis menggunakan JMeter sebelum penggelapan sistem (release), serta melakukan pemantauan latensi kueri secara real-time melalui dasbor pemantauan Grafana.
 
 ADR-002: 
-# ADR-[001]: [Pemrosesan Berkas PDF dan Uji Plagiasi Secara Asinkron Menggunakan Message Queue]
+# ADR-[002]: [Pemrosesan Berkas PDF dan Uji Plagiasi Secara Asinkron Menggunakan Message Queue]
 - **Status:** Diusulkan 
 - **Tanggal:** [15-10-2026]
 - **Pengambil keputusan:** [Muhammad Ishak]
