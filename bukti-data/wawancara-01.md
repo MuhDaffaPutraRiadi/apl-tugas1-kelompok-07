@@ -2,7 +2,7 @@
 
 - **Tanggal:** 24-10-2026
 - **Responden (peran saja):** Mahasiswa Akhir / Penulis Tugas Akhir (R1)
-- **Pewawancara:** [Nama Anggota 1]
+- **Pewawancara:** [Muhammad Ishak]
 - **Layanan yang dibahas:** Layanan Repository Institusi (Pencarian dan Unggah Dokumen)
 
 ### Pertanyaan dan ringkasan jawaban
