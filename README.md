@@ -26,7 +26,7 @@ Assignment & Assessment
 Academic Management
 Layanan Pendukung Kampus
 Academic Management |
-| Layanan inti | Layanan KRS di SIAKAD: pengisian, persetujuan dosen wali, perubahan, dan cetak KRS
+| Layanan inti | Layanan repository institusi dan jurnal ilmiah UMI: unggah karya, verifikasi, publikasi, dan pencarian
 Layanan kelas di SPADA UMI-Kalam: pendaftaran kelas, unggah materi, akses materi, dan pengumuman
 Layanan tugas di SPADA UMI-Kalam: pemberian tugas, pengumpulan, tenggat, dan pemeriksaan kemiripan
 Layanan tugas akhir: pengajuan judul, penetapan pembimbing, bimbingan, seminar atau sidang, dan penilaian
@@ -66,13 +66,13 @@ Status: Belum / Draf / Selesai. Perbarui tabel ini setiap ada perubahan.
 |---|---|---|---|
 | BAB I | laporan/BAB1-pendahuluan.md | | Selesai |
 | A1 | laporan/A1-konteks-arsitektur.md | Muh Daffa Putra Riadi | Selesai |
-| A2 | laporan/A2-stakeholder.md | Muh Daffa Putra Riadi | Selesai |
-| A3 | laporan/A3-batasan.md | | Selesai |
-| A4 | laporan/A4-asr.md | | Selesai |
-| A5 | laporan/A5-keputusan-arsitektur.md dan adr/ | | Selesai |
-| B1 | laporan/B1-karakteristik.md | | Selesai |
-| B2 | laporan/B2-atribut-terukur.md | | Selesai |
-| B3 | laporan/B3-tiga-struktur.md dan diagram/ | | Selesai |
+| A2 | laporan/A2-stakeholder.md | Muhammad Ishak | Selesai |
+| A3 | laporan/A3-batasan.md | Muhammad Ishak | Selesai |
+| A4 | laporan/A4-asr.md | Muhammad Ishak | Selesai |
+| A5 | laporan/A5-keputusan-arsitektur.md dan adr/ | Muhammad Ishak | Selesai |
+| B1 | laporan/B1-karakteristik.md | Muhammad Ishak | Selesai |
+| B2 | laporan/B2-atribut-terukur.md | Muhammad Ishak | Selesai |
+| B3 | laporan/B3-tiga-struktur.md dan diagram/ | Muhammad Ishak | Selesai |
 | B4 | laporan/B4-iso-25010.md | | Selesai |
 | B5 | laporan/B5-trade-off.md | | Selesai |
 | BAB IV | laporan/BAB4-penutup.md | | Selesai |
