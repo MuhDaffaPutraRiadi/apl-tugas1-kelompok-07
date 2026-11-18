@@ -1,30 +1,34 @@
 # BAB I. Pendahuluan
 
 <!-- Gambaran subsistem dan layanan inti yang ditugaskan, ruang lingkup, dan sumber data. -->
-<!-- Penanggung jawab: [Muhammad Ishak] -->
-
+<!-- Penanggung jawab: Muhammad Ishak (revisi: Muh. Daffa Putra Riadi) -->
 
 ## 1.1 Gambaran Layanan Inti
-Layanan Repository Institusi dan Jurnal Ilmiah Universitas Muslim Indonesia (UMI) yang merupakan bagian dari subsistem *Student Learning Platform* adalah sebuah platform digital terpusat yang dirancang untuk mengelola, menyimpan, melestarikan, dan mempublikasikan karya intelektual sivitas akademika. 
 
-Layanan inti dari sistem ini mencakup siklus hidup dokumen akademik secara menyeluruh, mulai dari proses **pengunggahan karya ilmiah** oleh mahasiswa dan dosen, **verifikasi administrasi dan cek plagiasi** oleh pengelola/editor, **publikasi daring** secara terbuka (Open Access), hingga penyediaan mesin **pencarian** berkinerja tinggi bagi publik. Sistem ini tidak hanya berfungsi sebagai arsip digital kampus, tetapi juga dirancang untuk memiliki interoperabilitas tinggi agar metadata publikasi dapat dipanen (*harvested*) oleh mesin pengindeks nasional dan internasional seperti SINTA, Garuda, dan Google Scholar.
+Laporan ini membahas arsitektur layanan inti yang ditugaskan kepada Kelompok I-7, yaitu **layanan repository institusi dan jurnal ilmiah Universitas Muslim Indonesia (UMI)**. Layanan ini termasuk subsistem *Student Learning Platform* pada ekosistem Smart Campus UMI dan berfungsi mengelola, menyimpan, dan mempublikasikan karya ilmiah sivitas akademika.
+
+Layanan mencakup empat kegiatan utama: **unggah karya** oleh mahasiswa atau dosen, **verifikasi** oleh petugas atau editor, **publikasi** secara daring, dan **pencarian** oleh pengguna. Repository institusi UMI beralamat di repository.umi.ac.id, memakai platform *E-Prints*, dan tercatat pada portal agregator RAMA Kemdiktisaintek dengan 2.332 dokumen pada saat diakses [1]. Jurnal ilmiah diterbitkan pada situs terpisah. Sebagai contoh, jurnal KIMA milik Fakultas Sastra berjalan pada *Open Journal Systems* (OJS) [2].
+
+Karena karya repository ditampilkan pada portal nasional [1], rancangan arsitektur dalam laporan ini memperhatikan interoperabilitas, yaitu kemampuan metadata karya diambil oleh pihak eksternal.
 
 ## 1.2 Ruang Lingkup (Kasus Penggunaan)
-Batasan ruang lingkup fungsional dari arsitektur layanan repository dan jurnal ilmiah ini difokuskan pada empat kasus penggunaan (*use case*) utama berikut:
 
-1. **Kasus Penggunaan 1: Pengunggahan Karya Ilmiah (Submission)**
-   Mahasiswa tingkat akhir atau dosen penulis melakukan autentikasi melalui sistem identitas kampus, lalu mengunggah berkas karya ilmiah (berformat PDF) beserta kelengkapan metadata (judul, abstrak, kata kunci, dan program studi) ke dalam sistem *staging*.
-2. **Kasus Penggunaan 2: Verifikasi dan Validasi Dokumen (Review)**
-   Pengelola repository atau editor jurnal meninjau karya ilmiah yang baru masuk, melakukan pengecekan keaslian (uji plagiasi) menggunakan layanan pihak ketiga, serta memberikan status *Approve* (terima untuk publikasi) atau *Reject* (kembalikan dengan catatan revisi).
-3. **Kasus Penggunaan 3: Publikasi dan Integrasi Metadata (Publishing)**
-   Sistem secara otomatis memindahkan dokumen yang telah disetujui ke dalam penyimpanan publik, menghasilkan tautan permanen/URI, dan mengekspos metadata dokumen tersebut melalui protokol standar (seperti OAI-PMH) agar dapat disinkronisasi oleh pihak eksternal.
-4. **Kasus Penggunaan 4: Pencarian dan Pengunduhan (Search & Retrieval)**
-   Pengguna akhir (peneliti, mahasiswa, atau masyarakat umum) melakukan pencarian karya ilmiah berdasarkan kata kunci tertentu pada antarmuka mesin pencari, melihat detail metadata, dan mengunduh berkas PDF publikasi secara langsung dengan waktu tanggap layanan yang cepat.
+Ruang lingkup laporan difokuskan pada empat kasus penggunaan (*use case*) berikut.
+
+| No | Kasus penggunaan | Pelaku | Uraian |
+|---|---|---|---|
+| 1 | Pengunggahan karya ilmiah | Mahasiswa atau dosen (penulis) | Masuk ke sistem, lalu mengunggah berkas karya (misalnya PDF) beserta metadata seperti judul, abstrak, kata kunci, dan program studi. |
+| 2 | Verifikasi dan validasi karya | Petugas repository atau editor jurnal | Meninjau karya yang masuk, memeriksa kelengkapan dan kelayakannya, lalu menerima untuk dipublikasikan atau mengembalikannya dengan catatan revisi. |
+| 3 | Publikasi karya dan penyediaan metadata | Petugas atau editor; portal agregator (misalnya RAMA) | Karya yang disetujui ditampilkan kepada publik dengan tautan yang tetap. Metadatanya disediakan agar dapat diambil portal eksternal [1]. |
+| 4 | Pencarian dan pengunduhan | Pengguna umum (peneliti, mahasiswa, masyarakat) | Mencari karya dengan kata kunci, melihat detail metadata, dan mengunduh karya yang tersedia. |
+
+**Di luar ruang lingkup:** layanan lain pada Smart Campus UMI (misalnya SIAKAD dan SPADA UMI-Kalam), pembangunan atau pengkodean sistem, serta pengujian keamanan sistem kampus. Target kinerja yang terukur dibahas pada Bab III (Bagian B).
 
 ## 1.3 Sumber Data
-Sistem repository dan jurnal ilmiah ini mengelola dan bergantung pada beberapa sumber data utama untuk mendukung operasionalnya, yaitu:
 
-* **Data Profil Pengguna:** Bersumber dari integrasi *database* kepegawaian atau Sistem Informasi Akademik (SIAKAD) UMI untuk memvalidasi status keaktifan mahasiswa (NIM) dan dosen (NIDN/NIP) yang akan mengunggah karya.
-* **Data Metadata Dokumen:** Bersumber dari input (*form entry*) pengguna saat mengunggah karya, yang berisi atribut relasional seperti judul, penulis (kreator), abstrak, tahun terbit, jenis koleksi (skripsi/tesis/jurnal), dan hak akses.
-* **Data Objek Fisik (Berkas):** Bersumber dari *file* digital (umumnya dokumen berformat `.pdf`) yang diunggah oleh sivitas akademika. Data ini membutuhkan manajemen penyimpanan khusus (*Object Storage*) karena ukurannya yang besar.
-* **Data Log dan Audit:** Bersumber dari sistem internal yang merekam riwayat aktivitas (tanggal unggah, riwayat persetujuan editor, log unduhan), serta laporan persentase kemiripan teks dari sistem deteksi plagiasi (*Plagiarism Checker*).
+Data laporan ini dikumpulkan dari empat sumber berikut. Seluruhnya tanpa data pribadi, dan responden ditulis sebagai R1, R2, dan seterusnya.
+
+1. **Informasi publik.** Portal RAMA Kemdiktisaintek untuk data repository UMI [1] dan situs jurnal KIMA untuk contoh platform dan kebijakan jurnal [2].
+2. **Pengalaman sebagai pengguna.** [isi: ringkas alur yang benar-benar dicoba kelompok pada repository dan jurnal UMI, serta kendala yang ditemui, termasuk kendala akses ke repository.umi.ac.id bila terjadi (tanggal, jaringan, pesan kesalahan)]. Tangkapan layar tersimpan di folder `bukti-data/`.
+3. **Wawancara atau survei singkat.** [isi: jumlah responden dan perannya, misalnya "5 responden (R1-R5), mahasiswa semester ..."]. Ringkasan setiap wawancara tersimpan di folder `bukti-data/`.
+4. **Pengamatan langsung.** [isi: ringkas pengamatan di lingkungan kampus, atau hapus butir ini bila tidak ada].
