@@ -1,20 +1,21 @@
 # BAB IV. Penutup
 
-<!-- Kesimpulan dan saran. Penanggung jawab: [Muhammad Ishak] -->
+<!-- Kesimpulan dan saran. -->
+<!-- Penanggung jawab: Muhammad Ishak (revisi: Muh. Daffa Putra Riadi) -->
 
 ## 4.1 Kesimpulan
-Berdasarkan hasil analisis dan perancangan arsitektur perangkat lunak pada subsistem **Student Learning Platform (Layanan Repository Institusi dan Jurnal Ilmiah UMI)**, dapat ditarik beberapa kesimpulan utama sebagai berikut:
 
-1. **Penerapan Karakteristik Arsitektur & ISO/IEC 25010:** Tiga karakteristik pendorong utama yang diidentifikasi meliputi *Performance* (Kinerja), *Security* (Keamanan), dan *Scalability* (Skalabilitas). Ketiganya telah dipetakan secara terukur sesuai standar ISO/IEC 25010 guna menjamin sistem mampu menangani beban puncak saat masa pencarian referensi dan wisuda tanpa mengorbankan integritas data karya ilmiah.
-2. **Keputusan Arsitektur Signifikan (ADR):** 
-   - Penggunaan mesin pencari terpisah (**Elasticsearch**) berhasil mengatasi masalah *bottleneck* pada database relasional, sehingga pencarian karya ilmiah dapat diselesaikan dalam waktu kurang dari 2 detik.
-   - Penerapan antrean pesan asinkron (**Message Queue**) memisahkan pemrosesan berat (ekstraksi PDF dan cek plagiasi) dari antarmuka pengguna, menjaga keterandalan (*reliability*) sistem saat pengunggahan berkas terjadi secara bersamaan.
-3. **Penyelarasan Stakeholder & Batasan:** Melalui pemetaan Peta *Power/Interest* Mendelow, kebutuhan utama dari seluruh stakeholder (LPPM, IT PDTI, Penulis, hingga Pihak Eksternal seperti SINTA/Google Scholar) dapat dipenuhi secara berimbang dengan memperhitungkan batasan teknologi, bisnis, dan operasional kampus UMI.
+Berdasarkan analisis dan perancangan arsitektur pada subsistem *Student Learning Platform*, yaitu layanan repository institusi dan jurnal ilmiah UMI, diperoleh kesimpulan berikut.
+
+1. **Konteks dan pemangku kepentingan.** Layanan berjalan di atas platform yang sudah ada dan berbeda, yaitu *E-Prints* untuk repository dan contohnya *Open Journal Systems* (OJS) untuk jurnal [1], [2]. Karena itu arsitektur berfokus pada penyempurnaan dan integrasi, bukan pembangunan dari nol. Stakeholder dari lima kelompok dipetakan pada peta power/interest. Petugas verifikasi, editor, dan pengelola teknis berada pada kuadran yang perlu dilibatkan paling dekat dalam keputusan arsitektur.
+2. **Karakteristik pendorong.** Tiga karakteristik pendorong utama adalah *Performance* (kinerja), *Security* (keamanan), dan *Scalability* (skalabilitas). Ketiganya dirumuskan dengan ukuran yang terukur dan dipetakan ke ISO/IEC 25010, sehingga dapat menjadi dasar menilai apakah arsitektur memenuhi kebutuhan, khususnya saat pencarian ramai dan pengunggahan berkas terjadi bersamaan.
+3. **Keputusan arsitektur.** Dua keputusan utama dicatat dalam bentuk ADR: pemisahan mesin pencari dari basis data utama, dan pemakaian antrean pesan asinkron untuk pemrosesan berat seperti ekstraksi berkas. Kedua keputusan ini direkomendasikan untuk menjawab kebutuhan pencarian yang cepat dan pengunggahan yang andal. Efektivitasnya masih berupa rancangan dan perlu dibuktikan melalui pengujian terhadap target pada Bagian B, serta ditimbang terhadap trade-off yang dibahas pada B5.
 
 ## 4.2 Saran
-Untuk pengembangan dan implementasi sistem Layanan Repository Institusi dan Jurnal Ilmiah UMI selanjutnya, disarankan beberapa langkah strategis berikut:
 
-1. **Penerapan Observabilitas & Monitoring Otomatis:** Perlu diimplementasikan sistem pemantauan ketersediaan dan kinerja server (seperti Prometheus dan Grafana) secara *real-time* untuk mendeteksi potensi *down-time* atau antrean pemrosesan PDF yang menumpuk.
-2. **Skalabilitas Penyimpanan (Object Storage):** Mengingat estimasi pertumbuhan berkas PDF yang dapat mencapai 500 GB per tahun, disarankan untuk segera mentransisikan penyimpanan lokal ke *Object Storage* (seperti MinIO internal atau *Cloud Storage*) agar kapasitas penyimpanan dapat di-scale-out secara independen.
-3. **Pengujian Keamanan Berkala:** Menerapkan penandatanganan digital (*digital watermark*) pada setiap PDF yang terbit serta melakukan pengujian penetrasi (*penetration testing*) secara berkala untuk mencegah manipulasi dokumen dan peretasan hak akses.
-4. **Otomatisasi Pipa CI/CD:** Membangun antrean *Continuous Integration/Continuous Deployment* (CI/CD) yang dilengkapi pengujian performa otomatis untuk memastikan setiap pembaruan kode mematuhi batas toleransi atribut kualitas yang telah ditetapkan dalam ADR.
+Untuk pengembangan dan penerapan selanjutnya, disarankan langkah berikut.
+
+1. **Pemantauan otomatis.** Memasang pemantauan ketersediaan dan kinerja layanan (misalnya Prometheus dan Grafana) agar gangguan dan antrean pemrosesan yang menumpuk dapat terdeteksi dini.
+2. **Penyimpanan berkas yang dapat diperluas.** Karena jumlah berkas karya terus bertambah, perlu dipertimbangkan penyimpanan objek (misalnya MinIO atau penyimpanan awan) agar kapasitas dapat ditambah tanpa mengganggu layanan. Kebutuhan kapasitas perlu diperkirakan dari data pertumbuhan dokumen yang sebenarnya.
+3. **Pengamanan dan pengujian keamanan berkala.** Menjaga integritas dokumen yang terbit dan hak akses pengguna, dengan pengujian keamanan berkala yang dilakukan oleh pihak berwenang di lingkungan kampus, bukan oleh pengguna biasa.
+4. **Validasi dengan data lapangan.** Melengkapi penilaian stakeholder dan batasan dengan wawancara kepada petugas, editor, dan pengelola teknis, serta menguji target kinerja dan skalabilitas dengan uji beban sebelum keputusan arsitektur diterapkan.
