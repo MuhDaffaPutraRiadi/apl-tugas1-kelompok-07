@@ -4,8 +4,8 @@ Konteks & Keputusan Arsitektur (Pertemuan 5) serta Karakteristik Arsitektur & At
 
 | Keterangan | Isi |
 |---|---|
-| Kelompok | Bagian [VII] – Kelompok [07] |
-| Subsistem | Academic Management
+| Kelompok | Bagian [I] – Kelompok [07] |
+| Subsistem | Student Learning Platform
 Student Learning Platform
 Assignment & Assessment
 Assignment & Assessment
