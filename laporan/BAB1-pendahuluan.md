@@ -30,5 +30,3 @@ Data laporan ini dikumpulkan dari empat sumber berikut. Seluruhnya tanpa data pr
 
 1. **Informasi publik.** Portal RAMA Kemdiktisaintek untuk data repository UMI [1] dan situs jurnal KIMA untuk contoh platform dan kebijakan jurnal [2].
 2. **Pengalaman sebagai pengguna.** [isi: ringkas alur yang benar-benar dicoba kelompok pada repository dan jurnal UMI, serta kendala yang ditemui, termasuk kendala akses ke repository.umi.ac.id bila terjadi (tanggal, jaringan, pesan kesalahan)]. Tangkapan layar tersimpan di folder `bukti-data/`.
-3. **Wawancara atau survei singkat.** [isi: jumlah responden dan perannya, misalnya "5 responden (R1-R5), mahasiswa semester ..."]. Ringkasan setiap wawancara tersimpan di folder `bukti-data/`.
-4. **Pengamatan langsung.** [isi: ringkas pengamatan di lingkungan kampus, atau hapus butir ini bila tidak ada].
