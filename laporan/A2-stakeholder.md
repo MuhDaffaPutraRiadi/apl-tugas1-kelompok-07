@@ -1,48 +1,40 @@
 # A2. Stakeholder dan Peta Power/Interest
 
-<!-- Penanggung jawab: [Muhammad Ishak] -->
-<!-- Yang diminta: Stakeholder register minimal 6 stakeholder dari lima kelompok, ditambah peta power/interest (gambar dari folder diagram/). -->
-<!-- Hapus komentar ini setelah bagian selesai. -->
+<!-- Penanggung jawab: Muh. Daffa Putra Riadi -->
 
+Bagian ini mengidentifikasi pihak-pihak yang berkepentingan pada layanan repository institusi dan jurnal ilmiah UMI, lalu memetakannya menurut *power* (pengaruh terhadap keputusan dan keberhasilan layanan) dan *interest* (kepentingan terhadap layanan). Penilaian ini berupa rekomendasi awal yang disusun dari informasi publik [1], [2] dan analisis alur layanan, dan akan disesuaikan bila hasil wawancara menunjukkan hal yang berbeda.
 
+## A2.1 Register stakeholder
 
+| Kode | Stakeholder | Kelompok | Kebutuhan utama | Ekspektasi kualitas | Prioritas | Power / Interest |
+|---|---|---|---|---|---|---|
+| S1 | Mahasiswa (penulis karya) | Pengguna akhir | Mengunggah karya, memantau status verifikasi, dan memastikan karya dapat ditemukan. | Mudah dipakai, status jelas, tidak gagal saat mendekati batas pengumpulan. | Tinggi | Rendah / Tinggi |
+| S2 | Dosen dan peneliti | Pengguna akhir | Menerbitkan artikel dan karya, serta menelusuri karya sebagai rujukan. | Karya terindeks dan mudah dirujuk, proses penerbitan transparan. | Sedang | Rendah / Tinggi |
+| S3 | Pengunjung dan pembaca umum | Pengguna akhir | Mencari, membaca, dan mengunduh karya tanpa akun. | Pencarian cepat dan tepat, halaman selalu dapat dibuka. | Rendah | Rendah / Rendah |
+| S4 | Petugas verifikasi dan editor jurnal | Tim operasional | Memeriksa, menyunting, dan menyetujui karya; mencatat jejak keputusan. | Alur kerja sederhana bagi non-teknis, riwayat verifikasi tercatat, beban kerja wajar. | Tinggi | Tinggi / Tinggi |
+| S5 | Pengelola teknis platform | Tim pengembang | Menjaga platform (E-Prints, OJS) berjalan, menerapkan perubahan, dan integrasi. | Perawatan mudah, perubahan aman, serta pencadangan dan pemulihan jelas. | Tinggi | Tinggi / Tinggi |
+| S6 | Pimpinan universitas dan unit penerbit (misalnya P3I fakultas [2]) | Manajer bisnis | Visibilitas karya institusi, kepatuhan kebijakan, dan laporan keluaran ilmiah. | Layanan andal, karya terpublikasi dan terdata, serta sesuai kebijakan. | Sedang | Tinggi / Rendah |
+| S7 | Portal agregator nasional (misalnya RAMA Kemdiktisaintek [1]) | Pihak eksternal | Mengambil metadata karya repository secara berkala. | Metadata baku dan konsisten, layanan dapat dijangkau saat pengambilan data. | Sedang | Tinggi / Rendah |
 
-## 1. Stakeholder Register
-Tabel berikut mendaftarkan 6 stakeholder dari lima kelompok stakeholder utama untuk Layanan Repository Institusi dan Jurnal Ilmiah UMI:
+Ketujuh stakeholder berasal dari lima kelompok yang diminta: pengguna akhir (S1–S3), tim operasional (S4), tim pengembang (S5), manajer bisnis (S6), dan pihak eksternal (S7).
 
-| Stakeholder | Kelompok | Kebutuhan Utama | Ekspektasi Kualitas | Prioritas | Power / Interest |
-|---|---|---|---|---|---|
-| **Pengelola Repository & LPPM UMI** | Manajer Bisnis | Memastikan karya ilmiah tervalidasi, sesuai standar publikasi, dan terbebas dari plagiasi. | Data akurat, alur verifikasi jelas, dan laporan publikasi terintegrasi. | Tinggi | High Power / High Interest |
-| **Auditor Mutu Internal UMI** | Pihak Eksternal | Memastikan seluruh dokumen publikasi terdata rapi dan mematuhi regulasi akreditasi. | Akses log transparan, data konsisten, dan mudah diaudit. | Tinggi | High Power / Low Interest |
-| **Mahasiswa & Dosen Penulis** | Pengguna Akhir | Mengunggah karya ilmiah, memantau status verifikasi, dan mencari referensi jurnal. | Antarmuka mudah digunakan (*Usability*) dan pencarian cepat (< 2 detik). | Tinggi | Low Power / High Interest |
-| **Tim Pengembang (PDTI UMI)** | Tim Pengembang | Mengembangkan modul pencarian, form unggah, dan integrasi API sistem eksternal. | Kode modular, mudah dirawat (*Maintainability*), dan dokumentasi rapi. | Sedang | Low Power / Low Interest |
-| **Tim Operasional Server (IT)** | Tim Operasional | Mengelola infrastruktur server, kapasitas penyimpanan PDF, dan keamanan jaringan. | Ketersediaan tinggi (*Availability 24/7*) dan sistem aman dari peretasan. | Tinggi | High Power / Low Interest |
-| **Pihak Eksternal (SINTA / Google Scholar)** | Pihak Eksternal | Memanen (*harvesting*) metadata karya ilmiah secara otomatis untuk pengindeksan publikasi. | Standar metadata konsisten (*Interoperability*) dan akses OAI-PMH stabil. | Sedang | High Power / Low Interest |
+## A2.2 Peta power/interest
 
----
+![Peta power/interest (Mendelow)](../diagram/A2-peta-power-interest.png)
 
-## 2. Peta Power/Interest (Mendelow) dan Strategi
+*Gambar A2.1. Peta power/interest stakeholder layanan repository dan jurnal ilmiah UMI. Berkas sumber: `diagram/A2-peta-power-interest.drawio`.*
 
-Posisi tiap stakeholder pada Peta *Power/Interest* digambarkan pada diagram `diagram/A2-peta-power-interest.png`. Berikut adalah pembagian kuadran dan strategi pengelolaannya:
+Dasar penempatan: *power* dinilai dari kemampuan memengaruhi keputusan penerbitan karya, kelangsungan layanan, dan arah perubahan. Mahasiswa dan dosen berjumlah banyak dan berkepentingan tinggi, tetapi tidak menentukan keputusan penerbitan, sehingga *power*-nya rendah. Petugas verifikasi, editor, dan pengelola teknis menentukan apakah sebuah karya terbit dan apakah layanan berjalan, sehingga keduanya berada di kuadran *manage closely*.
 
-![Peta Power Interest Stakeholder](diagram/A2-peta-power-interest.png)
+## A2.3 Strategi tiap kuadran
 
----
+| Kuadran | Stakeholder | Strategi | Bentuk tindakan |
+|---|---|---|---|
+| **Manage closely** (power tinggi, interest tinggi) | S4, S5 | Libatkan langsung dalam keputusan arsitektur. | Meminta masukan sebelum ADR ditetapkan, meninjau alur verifikasi bersama petugas, dan menyepakati rencana perubahan teknis dengan pengelola platform. |
+| **Keep satisfied** (power tinggi, interest rendah) | S6, S7 | Penuhi harapan pokok tanpa membebani mereka. | Menyampaikan ringkasan berkala kepada pimpinan dan unit penerbit, serta menjaga metadata dan ketersediaan layanan agar sesuai kebutuhan portal nasional. |
+| **Keep informed** (power rendah, interest tinggi) | S1, S2 | Beri informasi yang jelas dan terbuka. | Menampilkan status verifikasi yang jelas, menyediakan panduan unggah, dan mengumumkan perubahan layanan atau jadwal perawatan. |
+| **Monitor** (power rendah, interest rendah) | S3 | Pantau dengan usaha minimal. | Memperhatikan keluhan dan pola pencarian umum, tanpa pendekatan khusus. |
 
-### Penjelasan Strategi Pengelolaan Kuadran
+## A2.4 Keterbatasan
 
-* **KEEP SATISFIED (Puaskan & Pelihara) — High Power / Low Interest**
-  * **Stakeholder:** Auditor Mutu Internal UMI, Tim Operasional Server (IT), Pihak Eksternal (SINTA / Google Scholar).
-  * **Strategi Audit & Stabilitas:** Sediakan log transparan dan jaga ketersediaan server tanpa membebani urusan teknis harian.
-
-* **MANAGE CLOSELY (Kelola dengan Erat) — High Power / High Interest**
-  * **Stakeholder:** Pengelola Repository & LPPM UMI, Dosen Pengampu / Editor Jurnal.
-  * **Strategi Kolaborasi Erat:** Libatkan langsung pada aturan bisnis repository, alur approval verifikasi, dan format data publikasi.
-
-* **MONITOR (Pantau / Minimum Effort) — Low Power / Low Interest**
-  * **Stakeholder:** Tim Pengembang (PDTI UMI).
-  * **Strategi Pemantauan:** Pantau metrik kualitatif kode, review pull request, dan status performa sistem berkala.
-
-* **KEEP INFORMED (Beri Informasi / Komunikasi) — Low Power / High Interest**
-  * **Stakeholder:** Mahasiswa & Dosen Penulis.
-  * **Strategi Komunikasi Rutin:** Berikan panduan alur unggah dokumen PDF, notifikasi status verifikasi karya ilmiah real-time, dan kemudahan pengaduan kendala.
+Penilaian *power* dan *interest* pada S4–S7 belum diuji langsung dengan wawancara kepada petugas, pengelola, atau pimpinan. Penempatan keempatnya disusun dari informasi publik dan analisis alur layanan, sehingga dapat bergeser setelah data wawancara tersedia.
