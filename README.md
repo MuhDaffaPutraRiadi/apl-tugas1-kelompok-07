@@ -54,8 +54,8 @@ Layanan rusunawa: pendaftaran, seleksi, penempatan kamar, dan pengaduan penghuni
 | No | Stambuk | Nama | Akun GitHub | Kode yang dikerjakan |
 |---|---|---|---|---|
 | 1 | 13020240186 | Muh Daffa Putra Riadi | airithowatanabe@gmail.com | A1, BAB I, BAB IV |
-| 2 | 13020240180 | Muhammad Ishak| muhishak4506@gmail.com | A2-A5, B1-B5 |
-| 3 | 13020240188 | Muh Fathul Mubarak |mubarakfathul79@gmail.com |  |
+| 2 | 13020240180 | Muhammad Ishak| muhishak4506@gmail.com | A2-A3, B1-B5 |
+| 3 | 13020240188 | Muh Fathul Mubarak |mubarakfathul79@gmail.com | A4-A5 |
 | 4 | | | @ | |
 
 ## Peta berkas dan penanggung jawab
@@ -68,8 +68,8 @@ Status: Belum / Draf / Selesai. Perbarui tabel ini setiap ada perubahan.
 | A1 | laporan/A1-konteks-arsitektur.md | Muh Daffa Putra Riadi | Selesai |
 | A2 | laporan/A2-stakeholder.md | Muhammad Ishak | Selesai |
 | A3 | laporan/A3-batasan.md | Muhammad Ishak | Selesai |
-| A4 | laporan/A4-asr.md | Muhammad Ishak | Selesai |
-| A5 | laporan/A5-keputusan-arsitektur.md dan adr/ | Muhammad Ishak | Selesai |
+| A4 | laporan/A4-asr.md | Muh Fathul Mubarak | Selesai |
+| A5 | laporan/A5-keputusan-arsitektur.md dan adr/ | Muh Fathul Mubarak | Selesai |
 | B1 | laporan/B1-karakteristik.md | Muhammad Ishak | Selesai |
 | B2 | laporan/B2-atribut-terukur.md | Muhammad Ishak | Selesai |
 | B3 | laporan/B3-tiga-struktur.md dan diagram/ | Muhammad Ishak | Selesai |
